@@ -93,7 +93,7 @@ document.getElementById("container").addEventListener("click", function (event) 
                 const result = document.getElementById("result")
                 result.innerHTML = `
                             <h1>Congratulation 👑</h1>
-                            <h2>"${pos1val}" IS WIN!</h2>
+                            <h2>"${pos1val}" IS WINEER!</h2>
                 `
                 // console.log(pos1val)
             }
@@ -104,7 +104,6 @@ document.getElementById("container").addEventListener("click", function (event) 
         result.innerHTML = "<h1>Draw</h1>"
 
     }
-
 
 
 
